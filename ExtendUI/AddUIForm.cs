@@ -27,7 +27,7 @@ namespace ExtendUI
         {
             if (string.IsNullOrWhiteSpace(tbNameItem.Text))
             {
-                MessageBox.Show("Введите имя элемента!", "Ошибка",
+                MessageBox.Show("Введите имя элемента!", "Ошибка!!!!",
                     MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
             }
